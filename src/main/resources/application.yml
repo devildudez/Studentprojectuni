@@ -1,13 +1,14 @@
+
 server:
   port: 8080
 
 spring:
   main:
     allow-circular-references: true
+
   application:
     name: student
-  jpa:
-    hibernate.ddl-auto: update
+
   datasource:
     url: jdbc:postgresql://localhost:5432/students_db
     username: postgres
@@ -16,3 +17,14 @@ spring:
       schema: students_schema
       connection-init-sql: CREATE SCHEMA IF NOT EXISTS students_schema;
       connection-timeout: 10000
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    schemas: students_schema
+    default-schema: students_schema
+    baseline-on-migrate: true
