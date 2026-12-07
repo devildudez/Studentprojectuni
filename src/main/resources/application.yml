@@ -1,4 +1,3 @@
-
 server:
   port: 8080
 
@@ -28,3 +27,15 @@ spring:
     schemas: students_schema
     default-schema: students_schema
     baseline-on-migrate: true
+
+logging:
+  level:
+    root: INFO
+    com.example.student: DEBUG
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+    display-request-duration: true
+  api-docs:
+    path: /v3/api-docs

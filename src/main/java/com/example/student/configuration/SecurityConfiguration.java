@@ -1,4 +1,3 @@
-
 package com.example.student.configuration;
 
 import com.example.student.security.JwtFilter;
@@ -53,7 +52,12 @@ public class SecurityConfiguration {
                                 "/error"
                         ).permitAll()
 
-                        // Allow login API
+                        // Allow Swagger and login API
+                        .requestMatchers(
+                                "/swagger-ui.html",
+                                "/swagger-ui/**",
+                                "/v3/api-docs/**"
+                        ).permitAll()
                         .requestMatchers("/api/v1/auth/**")
                         .permitAll()
 

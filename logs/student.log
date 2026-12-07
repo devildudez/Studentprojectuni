@@ -1,0 +1,40 @@
+2026-12-07 17:33:47.205 INFO  [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-12-07 17:33:47.263 INFO  [main] c.e.s.controller.UserControllerTest - Starting UserControllerTest using Java 21.0.12.1 with PID 17926 (started by devildudez in /Users/devildudez/Documents/Studentprojectuni)
+2026-12-07 17:33:47.263 DEBUG [main] c.e.s.controller.UserControllerTest - Running with Spring Boot v4.0.8, Spring v7.0.9
+2026-12-07 17:33:47.264 INFO  [main] c.e.s.controller.UserControllerTest - No active profile set, falling back to 1 default profile: "default"
+2026-12-07 17:33:49.810 INFO  [main] o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name com.example.student.service.CustomUserDetailsService#0
+2026-12-07 17:33:50.234 INFO  [main] o.s.b.w.a.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-12-07 17:33:50.722 DEBUG [main] c.example.student.security.JwtFilter - Filter 'jwtFilter' configured for use
+2026-12-07 17:33:50.736 INFO  [main] o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-12-07 17:33:50.737 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-12-07 17:33:50.739 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Completed initialization in 2 ms
+2026-12-07 17:33:50.793 INFO  [main] c.e.s.controller.UserControllerTest - Started UserControllerTest in 4.079 seconds (process running for 5.314)
+2026-12-07 17:33:51.304 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.student.controller.StudentControllerTest]: StudentControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07 17:33:51.312 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.student.StudentApplication for test class com.example.student.controller.StudentControllerTest
+2026-12-07 17:33:51.313 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.student.controller.StudentControllerTest]: StudentControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07 17:33:51.319 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.student.StudentApplication for test class com.example.student.controller.StudentControllerTest
+2026-12-07 17:33:51.365 INFO  [main] c.e.s.c.StudentControllerTest - Starting StudentControllerTest using Java 21.0.12.1 with PID 17926 (started by devildudez in /Users/devildudez/Documents/Studentprojectuni)
+2026-12-07 17:33:51.366 DEBUG [main] c.e.s.c.StudentControllerTest - Running with Spring Boot v4.0.8, Spring v7.0.9
+2026-12-07 17:33:51.366 INFO  [main] c.e.s.c.StudentControllerTest - No active profile set, falling back to 1 default profile: "default"
+2026-12-07 17:33:51.670 INFO  [main] o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name com.example.student.service.CustomUserDetailsService#0
+2026-12-07 17:33:51.767 INFO  [main] o.s.b.w.a.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-12-07 17:33:51.889 DEBUG [main] c.example.student.security.JwtFilter - Filter 'jwtFilter' configured for use
+2026-12-07 17:33:51.890 INFO  [main] o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-12-07 17:33:51.890 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-12-07 17:33:51.891 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2026-12-07 17:33:51.918 INFO  [main] c.e.s.c.StudentControllerTest - Started StudentControllerTest in 0.593 seconds (process running for 6.438)
+2026-12-07 17:33:52.029 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.student.controller.AuthControllerTest]: AuthControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07 17:33:52.033 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.student.StudentApplication for test class com.example.student.controller.AuthControllerTest
+2026-12-07 17:33:52.034 INFO  [main] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.student.controller.AuthControllerTest]: AuthControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07 17:33:52.037 INFO  [main] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.student.StudentApplication for test class com.example.student.controller.AuthControllerTest
+2026-12-07 17:33:52.066 INFO  [main] c.e.s.controller.AuthControllerTest - Starting AuthControllerTest using Java 21.0.12.1 with PID 17926 (started by devildudez in /Users/devildudez/Documents/Studentprojectuni)
+2026-12-07 17:33:52.067 DEBUG [main] c.e.s.controller.AuthControllerTest - Running with Spring Boot v4.0.8, Spring v7.0.9
+2026-12-07 17:33:52.067 INFO  [main] c.e.s.controller.AuthControllerTest - No active profile set, falling back to 1 default profile: "default"
+2026-12-07 17:33:52.289 INFO  [main] o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name com.example.student.service.CustomUserDetailsService#0
+2026-12-07 17:33:52.359 INFO  [main] o.s.b.w.a.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-12-07 17:33:52.442 DEBUG [main] c.example.student.security.JwtFilter - Filter 'jwtFilter' configured for use
+2026-12-07 17:33:52.442 INFO  [main] o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-12-07 17:33:52.443 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-12-07 17:33:52.444 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-12-07 17:33:52.456 INFO  [main] c.e.s.controller.AuthControllerTest - Started AuthControllerTest in 0.415 seconds (process running for 6.977)
+2026-12-07 17:33:52.635 WARN  [main] o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public com.example.student.dto.AuthResponse com.example.student.controller.AuthController.login(com.example.student.dto.LoginRequest) with 2 errors: [Field error in object 'loginRequest' on field 'password': rejected value []; codes [NotBlank.loginRequest.password,NotBlank.password,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [loginRequest.password,password]; arguments []; default message [password]]; default message [Пароль обязателен]] [Field error in object 'loginRequest' on field 'email': rejected value [not-an-email]; codes [Email.loginRequest.email,Email.email,Email.java.lang.String,Email]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [loginRequest.email,email]; arguments []; default message [email],[Ljakarta.validation.constraints.Pattern$Flag;@7dc95d5f,.*]; default message [Некорректный email]] ]
