@@ -7,6 +7,7 @@ import com.example.student.model.Student;
 import com.example.student.repository.StudentRepository;
 import com.example.student.service.StudentService;
 import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -14,6 +15,7 @@ import java.text.MessageFormat;
 
 @Service
 @RequiredArgsConstructor
+@Slf4j
 public class StudentServiceImpl implements StudentService {
     private final StudentRepository studentRepository;
     private final StudentMapper studentMapper;
@@ -21,8 +23,9 @@ public class StudentServiceImpl implements StudentService {
     @Transactional
     @Override
     public StudentResponse save(StudentRequest studentRequest) {
-        return studentMapper.studentToResponse(
-                studentRepository.save(studentMapper.requestToStudent(studentRequest)));
+        Student savedStudent = studentRepository.save(studentMapper.requestToStudent(studentRequest));
+        log.info("Created student with id {}", savedStudent.getId());
+        return studentMapper.studentToResponse(savedStudent);
     }
 
     @Transactional(readOnly = true)
@@ -43,12 +46,15 @@ public class StudentServiceImpl implements StudentService {
         Student existedStudent = getStudentById(id);
         if(request.getPhoneNumber() != null) existedStudent.setPhoneNumber(request.getPhoneNumber());
         if(request.getEmail() != null) existedStudent.setEmail(request.getEmail());
-        return studentMapper.studentToResponse(studentRepository.save(existedStudent));
+        Student updatedStudent = studentRepository.save(existedStudent);
+        log.info("Updated student with id {}", id);
+        return studentMapper.studentToResponse(updatedStudent);
     }
 
     @Override
     public void deleteById(Long id) {
         studentRepository.deleteById(id);
+        log.info("Deleted student with id {}", id);
     }
 
     private Student getStudentById(Long id) {

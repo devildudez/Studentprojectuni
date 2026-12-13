@@ -31,7 +31,11 @@ spring:
 logging:
   level:
     root: INFO
-    com.example.student: DEBUG
+    com.example.student: INFO
+
+app:
+  logging:
+    directory: logging/logs
 
 springdoc:
   swagger-ui:

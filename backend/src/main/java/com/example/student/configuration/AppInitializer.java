@@ -36,7 +36,7 @@ public class AppInitializer {
             user.setPassword(passwordEncoder.encode(rawPassword));
             user.setRoles(roles);
             userRepository.save(user);
-            log.info("Created application user: {}", email);
+            log.info("Created application account with role {}", roles);
         }
     }
     private void createStudentsIfEmpty() {
