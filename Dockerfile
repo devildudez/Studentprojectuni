@@ -3,7 +3,10 @@ WORKDIR /app
 COPY .mvn .mvn
 COPY mvnw pom.xml ./
 RUN chmod +x mvnw && ./mvnw dependency:go-offline
-COPY src src
+COPY backend/src backend/src
+COPY frontend frontend
+COPY migrations migrations
+COPY logging/logback-spring.xml logging/logback-spring.xml
 RUN ./mvnw clean package -DskipTests
 
 FROM eclipse-temurin:21-jre

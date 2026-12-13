@@ -38,3 +38,54 @@
 2026-12-07 17:33:52.444 INFO  [main] o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
 2026-12-07 17:33:52.456 INFO  [main] c.e.s.controller.AuthControllerTest - Started AuthControllerTest in 0.415 seconds (process running for 6.977)
 2026-12-07 17:33:52.635 WARN  [main] o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public com.example.student.dto.AuthResponse com.example.student.controller.AuthController.login(com.example.student.dto.LoginRequest) with 2 errors: [Field error in object 'loginRequest' on field 'password': rejected value []; codes [NotBlank.loginRequest.password,NotBlank.password,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [loginRequest.password,password]; arguments []; default message [password]]; default message [Пароль обязателен]] [Field error in object 'loginRequest' on field 'email': rejected value [not-an-email]; codes [Email.loginRequest.email,Email.email,Email.java.lang.String,Email]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [loginRequest.email,email]; arguments []; default message [email],[Ljakarta.validation.constraints.Pattern$Flag;@7dc95d5f,.*]; default message [Некорректный email]] ]
+2026-12-07 18:18:29.523 INFO  [background-preinit] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-12-07 18:18:29.553 INFO  [main] c.example.student.StudentApplication - Starting StudentApplication using Java 21.0.12.1 with PID 20610 (/Users/devildudez/Documents/Studentprojectuni/target/classes started by devildudez in /Users/devildudez/Documents/Studentprojectuni)
+2026-12-07 18:18:29.554 DEBUG [main] c.example.student.StudentApplication - Running with Spring Boot v4.0.8, Spring v7.0.9
+2026-12-07 18:18:29.554 INFO  [main] c.example.student.StudentApplication - No active profile set, falling back to 1 default profile: "default"
+2026-12-07 18:18:30.091 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-07 18:18:30.126 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 29 ms. Found 2 JPA repository interfaces.
+2026-12-07 18:18:30.544 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-12-07 18:18:30.556 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-07 18:18:30.558 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-12-07 18:18:30.559 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-12-07 18:18:30.611 INFO  [main] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1031 ms
+2026-12-07 18:18:30.776 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-07 18:18:30.871 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@45796b2a
+2026-12-07 18:18:30.872 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-07 18:18:30.895 INFO  [main] org.flywaydb.core.FlywayExecutor - Database: jdbc:postgresql://localhost:5432/students_db (PostgreSQL 18.6)
+2026-12-07 18:18:30.936 INFO  [main] o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.020s)
+2026-12-07 18:18:30.953 INFO  [main] o.f.core.internal.command.DbMigrate - Current version of schema "students_schema": 2
+2026-12-07 18:18:30.956 INFO  [main] o.f.core.internal.command.DbMigrate - Schema "students_schema" is up to date. No migration necessary.
+2026-12-07 18:18:31.040 INFO  [main] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-07 18:18:31.086 INFO  [main] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.24.Final
+2026-12-07 18:18:31.353 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-07 18:18:31.420 INFO  [main] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/students_db]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.6
+	Default catalog/schema: students_db/students_schema
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-07 18:18:32.065 INFO  [main] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-07 18:18:32.098 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07 18:18:32.160 INFO  [main] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-07 18:18:32.317 DEBUG [main] c.example.student.security.JwtFilter - Filter 'jwtFilter' configured for use
+2026-12-07 18:18:32.704 INFO  [main] o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-12-07 18:18:32.819 WARN  [main] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-07 18:18:33.039 INFO  [main] o.s.b.w.a.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-12-07 18:18:33.352 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-12-07 18:18:33.370 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-12-07 18:18:33.378 INFO  [main] c.example.student.StudentApplication - Started StudentApplication in 4.178 seconds (process running for 4.42)
+2026-12-07 18:18:33.381 WARN  [main] o.s.c.events.SpringDocAppInitializer - SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-07 18:18:33.381 WARN  [main] o.s.c.events.SpringDocAppInitializer - SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-07 18:44:11.342 WARN  [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=6m10s152ms).
+2026-12-07 18:45:01.100 INFO  [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-07 18:45:01.111 INFO  [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-12-07 18:45:01.120 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07 18:45:01.124 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-07 18:45:01.128 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

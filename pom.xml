@@ -121,6 +121,30 @@
     </dependencies>
 
     <build>
+        <sourceDirectory>${project.basedir}/backend/src/main/java</sourceDirectory>
+        <testSourceDirectory>${project.basedir}/backend/src/test/java</testSourceDirectory>
+        <resources>
+            <resource>
+                <directory>${project.basedir}/backend/src/main/resources</directory>
+            </resource>
+            <resource>
+                <directory>${project.basedir}/frontend</directory>
+                <targetPath>static</targetPath>
+            </resource>
+            <resource>
+                <directory>${project.basedir}/migrations</directory>
+                <targetPath>db/migration</targetPath>
+                <includes>
+                    <include>V*.sql</include>
+                </includes>
+            </resource>
+            <resource>
+                <directory>${project.basedir}/logging</directory>
+                <includes>
+                    <include>logback-spring.xml</include>
+                </includes>
+            </resource>
+        </resources>
         <plugins>
             <plugin>
                 <groupId>org.jacoco</groupId>
